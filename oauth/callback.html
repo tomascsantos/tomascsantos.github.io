@@ -1,0 +1,12 @@
+<!doctype html>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<title>Finishing sign-in</title>
+<p>Finishing sign-in. If nothing happens, connect to Tailscale and reload this page.</p>
+<script>
+  // Tesla only accepts public addresses, so this passes its answer on to the
+  // private server that asked for it. Nothing is stored here.
+  location.replace("https://dadovida.tail68a1d6.ts.net:8012/oauth/callback" + location.search);
+</script>

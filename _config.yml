@@ -1,1 +1,3 @@
 theme: jekyll-theme-tactile
+# Jekyll skips folders that start with a dot unless they are listed.
+include: [".well-known"]
